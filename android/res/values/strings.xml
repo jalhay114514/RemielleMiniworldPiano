@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">蕾米埃尔の迷你世界自动弹奏工具</string>
+    <string name="svc_desc">用于在迷你世界里自动点击钢琴按键的辅助服务。只发送点击手势，不读取屏幕内容、不联网。</string>
+</resources>

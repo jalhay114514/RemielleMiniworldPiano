@@ -1,0 +1,34 @@
+# 编译产物 / 二进制（成品放 Release Assets，不进 git）
+*.exe
+*.apk
+*.aab
+*.dex
+*.class
+*.jar
+build/
+build2/
+dist/
+out/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+
+# 签名密钥与口令（绝对不要提交）
+*.keystore
+*.jks
+*.p12
+*.pepk
+keystore.properties
+
+# 运行期日志与导出
+错误日志.log
+App.log
+手机曲谱_*.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
